@@ -1,0 +1,6 @@
+{
+  "name": "Feni Studio Gateway",
+  "description": "Android-based SMS Gateway for bKash payments, designed to sync incoming SMS with Firebase Firestore.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
